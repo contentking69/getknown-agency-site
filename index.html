@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Known | Australia's Leading Personal Brand Agency</title>
+<meta name="description" content="Get Known builds influential personal brands for business owners. Done-for-you content, positioning, and growth from the team behind billions of views. Led by Nicholas Remondos, the Content King.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --bg:#000000; --panel:#0c0c0d; --panel2:#121214; --line:#26241d;
+    --txt:#f7f6f3; --mut:#9c988c;
+    --gold:#c9a84c;
+    --gold2:#d8b95e;
+    --goldsoft:#e7d49a;
+    --goldglow:rgba(201,168,76,.40);
+    --dark:#000;
+  }
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--txt);font-family:'Inter',-apple-system,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px}
+  .glow{position:fixed;top:-22%;left:50%;transform:translateX(-50%);width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,rgba(201,168,76,.10),transparent 64%);filter:blur(34px);z-index:0;pointer-events:none}
+  header,section,nav{position:relative;z-index:1}
+
+  /* NAV */
+  nav{display:flex;align-items:center;justify-content:space-between;max-width:920px;margin:0 auto;padding:20px 22px}
+  .logo{font-size:18px;font-weight:900;letter-spacing:.14em}
+  .logo .k{color:var(--gold)}
+  .navbtn{font-size:14px;font-weight:800;color:var(--dark);background:linear-gradient(120deg,var(--gold),var(--gold2));padding:11px 22px;border-radius:11px;text-decoration:none}
+
+  /* CTA */
+  .cta{display:inline-flex;align-items:center;gap:10px;font-size:18px;font-weight:800;color:var(--dark);background:linear-gradient(120deg,var(--gold),var(--gold2));padding:19px 46px;border-radius:14px;text-decoration:none;box-shadow:0 14px 40px var(--goldglow);transition:transform .16s ease,box-shadow .16s ease;letter-spacing:.01em}
+  .cta:hover{transform:translateY(-2px);box-shadow:0 20px 56px var(--goldglow)}
+  .cta .arw{transition:transform .16s ease}
+  .cta:hover .arw{transform:translateX(4px)}
+  .ctamicro{display:block;margin-top:12px;font-size:13px;color:var(--mut);letter-spacing:.02em}
+  .ctawrap{margin:30px 0 6px}
+
+  /* HERO */
+  .hero{padding:56px 0 50px;text-align:center}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--goldsoft);border:1px solid var(--line);background:rgba(201,168,76,.05);padding:8px 16px;border-radius:100px;margin-bottom:26px}
+  .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+  h1{font-size:clamp(40px,7.4vw,70px);font-weight:900;line-height:1.0;letter-spacing:-.025em;margin-bottom:20px}
+  h1 .hl{color:var(--gold)}
+  .sub{font-size:clamp(17px,2.6vw,20px);color:var(--mut);max-width:600px;margin:0 auto}
+
+  /* STAT BAR */
+  .stats{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;min-width:140px}
+  .stat .n{font-size:23px;font-weight:900;color:var(--gold);line-height:1}
+  .stat .l{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.07em;margin-top:6px}
+
+  .s{padding:54px 0}
+  .center{text-align:center}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--goldsoft);margin-bottom:12px}
+  h2{font-size:clamp(28px,4.6vw,42px);font-weight:900;letter-spacing:-.015em;margin-bottom:14px;line-height:1.06}
+  .lead{color:var(--mut);font-size:17px;max-width:620px;margin:0 auto}
+
+  /* SHIFT */
+  .shift{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:38px 28px;text-align:center;margin-top:8px}
+  .shift .big{font-size:clamp(22px,3.6vw,30px);font-weight:800;line-height:1.3;letter-spacing:-.01em}
+  .shift .big b{color:var(--gold)}
+
+  /* FRAMEWORK */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px 20px;text-align:left}
+  .step .num{font-size:13px;font-weight:900;color:var(--gold);letter-spacing:.1em;margin-bottom:12px}
+  .step h3{font-size:19px;font-weight:800;margin-bottom:8px}
+  .step p{font-size:14px;color:var(--mut);line-height:1.55}
+
+  /* SERVICES */
+  .vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+  .val{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px 18px;text-align:center}
+  .val .ic{width:46px;height:46px;margin:0 auto 14px;border-radius:12px;background:rgba(201,168,76,.1);display:flex;align-items:center;justify-content:center}
+  .val .ic svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .val h3{font-size:17px;font-weight:800;margin-bottom:7px}
+  .val p{font-size:14px;color:var(--mut);line-height:1.5}
+
+  /* PROOF */
+  .case{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:26px;margin-top:8px}
+  .case .quote{font-size:19px;font-weight:600;line-height:1.5;margin-bottom:18px;text-align:center}
+  .case .quote b{color:var(--gold)}
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .shots img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+  .who{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:18px;color:var(--mut);font-size:14px;text-align:center}
+  .who .av{width:40px;height:40px;border-radius:50%;background:linear-gradient(120deg,#8a7320,var(--gold));display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--dark);flex-shrink:0}
+
+  .wins{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+  .win{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .win .r{font-size:15px;font-weight:800;color:var(--gold);margin-bottom:6px}
+  .win .d{font-size:14px;color:var(--mut);line-height:1.5}
+  .caselink{display:block;text-align:center;margin-top:22px;color:var(--goldsoft);font-weight:700;text-decoration:none}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;color:var(--mut);font-size:13px;margin-top:24px}
+  footer b{color:var(--txt)}
+  footer .h{font-size:16px;font-weight:900;letter-spacing:.14em;color:var(--txt);margin-bottom:10px}
+  footer .h .k{color:var(--gold)}
+
+  @media(max-width:640px){
+    .steps,.vals{grid-template-columns:1fr}
+    .wins,.shots{grid-template-columns:1fr}
+    .hero{padding:40px 0 38px}
+    .s{padding:42px 0}
+    .stat{min-width:44%}
+    nav{padding:16px 22px}
+  }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+
+<nav>
+  <div class="logo">GET <span class="k">KNOWN</span></div>
+  <a href="#book" class="navbtn">Book a call</a>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge"><span class="dot"></span>Australia's Leading Personal Brand Agency</span>
+    <h1>From <span class="hl">invisible</span><br>to <span class="hl">influential.</span></h1>
+    <p class="sub">People follow people, not businesses. We build the personal brand that makes you the obvious choice in your market, done for you, end to end.</p>
+
+    <div class="ctawrap">
+      <a href="#book" class="cta">Book a free content audit <span class="arw">&rarr;</span></a>
+      <span class="ctamicro">No pitch. We show you exactly what we'd do for your brand.</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="n">Billions</div><div class="l">Of views created</div></div>
+      <div class="stat"><div class="n">100+</div><div class="l">Brands built</div></div>
+      <div class="stat"><div class="n">Done for you</div><div class="l">Strategy to posting</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="s">
+  <div class="wrap">
+    <div class="shift">
+      <p class="big">Your competitors are getting seen every day. <b>You're not.</b> The business with the strongest personal brand wins the trust, the leads, and the sale, before a single call.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap center">
+    <div class="eyebrow">The Get Known Framework</div>
+    <h2>How we turn you into the authority.</h2>
+    <p class="lead">A clear three-stage system. No guesswork, no posting and praying.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">STAGE 01</div>
+        <h3>Foundation</h3>
+        <p>Positioning, content strategy, and brand identity. We define exactly who you are to the market and why they should listen.</p>
+      </div>
+      <div class="step">
+        <div class="num">STAGE 02</div>
+        <h3>Growth</h3>
+        <p>Consistent, high-performing content that builds your audience and your authority. Filmed, edited, and posted for you.</p>
+      </div>
+      <div class="step">
+        <div class="num">STAGE 03</div>
+        <h3>Scale</h3>
+        <p>Inbound leads, systems, and reach. Content that works while you sleep and brings business to your door.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap center">
+    <div class="eyebrow">Done for you</div>
+    <h2>You run the business. We run the brand.</h2>
+    <div class="vals">
+      <div class="val">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+        <h3>Strategy and filming</h3>
+        <p>We plan the content and capture it. You just show up.</p>
+      </div>
+      <div class="val">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div>
+        <h3>Editing and posting</h3>
+        <p>Scroll-stopping edits, posted consistently across your platforms.</p>
+      </div>
+      <div class="val">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 7v6h-6"/></svg></div>
+        <h3>Growth and authority</h3>
+        <p>We track what works and double down, building real influence over time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap">
+    <div class="eyebrow center">The proof</div>
+    <h2 class="center">Real clients. Real results.</h2>
+    <div class="case">
+      <p class="quote">"These guys are <b>insanely good</b>. We went from barely getting seen to millions of views and customers walking in the door."</p>
+      <div class="shots">
+        <img src="images/ladonuts-testimonial.jpg" alt="LA Donuts testimonial and follower growth">
+        <img src="images/ladonuts-analytics.jpg" alt="LA Donuts analytics: millions of views">
+      </div>
+      <div class="who"><span class="av">LD</span><div><b style="color:#fff">LA Donuts</b> &middot; Frida, Owner &middot; 15M+ views &middot; 30k+ new followers</div></div>
+    </div>
+    <div class="wins">
+      <div class="win"><div class="r">Frida &middot; LA Donuts</div><div class="d">Grew a hospitality brand to 60k TikTok followers in 90 days, with foot traffic to match.</div></div>
+      <div class="win"><div class="r">Samantha &middot; Cleaning business</div><div class="d">A cleaner who built a personal brand from scratch and turned content into inbound leads.</div></div>
+    </div>
+    <a class="caselink" href="https://www.instagram.com/thegkagency" target="_blank" rel="noopener">See more client results on Instagram &rarr;</a>
+  </div>
+</section>
+
+<section class="s center" id="book">
+  <div class="wrap">
+    <h2>Ready to get known?</h2>
+    <p class="lead" style="margin-bottom:6px">Book a free content audit. We'll show you exactly what we'd do to make your brand impossible to ignore, no pressure to sign anything.</p>
+    <div class="ctawrap"><a href="#book" class="cta">Book a free content audit <span class="arw">&rarr;</span></a></div>
+    <p class="ctamicro">Led by Nicholas Remondos, the Content King.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="h">GET <span class="k">KNOWN</span></div>
+    <b>Give every business owner influence and a voice online.</b><br>
+    Mascot, NSW &middot; @thegkagency &middot; Australia's leading personal brand agency
+  </div>
+</footer>
+
+</body>
+</html>
